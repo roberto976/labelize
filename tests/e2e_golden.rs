@@ -443,6 +443,13 @@ fn golden_amazonshipping() {
     golden_zpl_with_tolerance("amazonshipping", 10.0);
 }
 
+#[test]
+fn golden_glsit() {
+    // GLS Italy: ^BX DataMatrix, ^GFA Z64 logo, ^FR on graphic boxes,
+    // Code128 barcode, "SHOP" delivery point, EuroPoste service
+    golden_zpl_with_tolerance("glsit", 8.0);
+}
+
 // ── EPL golden tests ──────────────────────────────────────────────
 
 #[test]
